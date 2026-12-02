@@ -43,17 +43,7 @@ from PySide6.QtWidgets import (
 from cedit.games import mhw
 from cedit.lib.base import GAME_WINDOW_MIN, GAME_WINDOW_SIZE, backup_file
 
-_HUNTER_FIELDS = [
-    ("name", "Name", str),
-    ("hunter_rank", "Hunter Rank", int),
-    ("master_rank", "Master Rank", int),
-    ("zeni", "Zenny", int),
-    ("research_points", "Research Points", int),
-    ("hunter_rank_xp", "HR XP", int),
-    ("master_rank_xp", "MR XP", int),
-    ("playtime_seconds", "Playtime (seconds)", int),
-    ("room_preference", "Room Preference", int),
-]
+_HUNTER_FIELDS = [(key, label, str if kind == "str" else int) for key, label, kind in mhw.HUNTER_FIELDS]
 
 
 class _CatalogPickerDialog(QDialog):

@@ -502,6 +502,21 @@ def set_item_quantity(data, target_key, item_id, quantity):
     slots[free] = {"id": item_id, "amount": quantity}
 
 
+# The Hunter Info fields the editor shows for each hunter: (key, label, "str" or "int"). Shared by cedit's MHW
+# window and hub's cedit plugin.
+HUNTER_FIELDS = [
+    ("name", "Name", "str"),
+    ("hunter_rank", "Hunter Rank", "int"),
+    ("master_rank", "Master Rank", "int"),
+    ("zeni", "Zenny", "int"),
+    ("research_points", "Research Points", "int"),
+    ("hunter_rank_xp", "HR XP", "int"),
+    ("master_rank_xp", "MR XP", "int"),
+    ("playtime_seconds", "Playtime (seconds)", "int"),
+    ("room_preference", "Room Preference", "int"),
+]
+
+
 def launch(parent):
     # Lazy import, same reasoning as games/dredge.py's own launch(): keep
     # this module (and therefore `import games`, the CLI, and every test
