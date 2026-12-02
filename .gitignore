@@ -18,3 +18,4 @@ build/
 dist/
 .venv-build/
 *.spec.bak
+*.egg-info/

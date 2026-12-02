@@ -4,7 +4,7 @@
 # Usage (from the repo root):
 #     ./packaging/install_cli.sh                 # build if missing, install to ~/.local/bin
 #     ./packaging/install_cli.sh /usr/local/bin  # or install somewhere else
-#     ./packaging/install_cli.sh --source        # skip building - symlink cli.py's source instead
+#     ./packaging/install_cli.sh --source        # skip building - run the checkout's source instead
 #     ./packaging/install_cli.sh --source /usr/local/bin  # flags and a directory can combine
 #
 # Mirrors install_app.sh: builds dist/cedit-cli/ automatically (via
@@ -18,10 +18,11 @@
 # the inner executable onto PATH, so `cedit-cli` still works as a normal
 # single command regardless of the folder underneath it.
 #
-# --source skips all of that and symlinks cli.py's own source instead:
-# no venv, no build step, works with just Python 3's standard library
-# (cli.py has no PySide6/Qt dependency - see README.txt's CLI section),
-# and a source symlink picks up later changes immediately on `git pull`.
+# --source skips all of that and installs a two-line launcher that runs
+# `python3 -m cedit.cli` from this checkout instead: no venv, no build step,
+# no PySide6/Qt (cedit.cli never imports it - see README.txt's CLI section),
+# and it picks up later changes immediately on `git pull`. (A symlink to
+# cedit/cli.py no longer works: it is a module inside the cedit package.)
 # Use this if you don't want PyInstaller involved at all.
 
 set -euo pipefail
@@ -42,9 +43,11 @@ done
 mkdir -p "$INSTALL_DIR"
 
 if [ "$SOURCE_MODE" = "1" ]; then
-    chmod +x "$REPO_ROOT/cli.py"
-    ln -sf "$REPO_ROOT/cli.py" "$INSTALL_DIR/$LINK_NAME"
-    echo "Linked $INSTALL_DIR/$LINK_NAME -> $REPO_ROOT/cli.py (needs python3 on PATH)."
+    rm -f "$INSTALL_DIR/$LINK_NAME"   # may be a symlink from an older --source install
+    printf '#!/bin/sh\nPYTHONPATH=%q${PYTHONPATH:+:$PYTHONPATH} exec python3 -m cedit.cli "$@"\n' "$REPO_ROOT" \
+        > "$INSTALL_DIR/$LINK_NAME"
+    chmod +x "$INSTALL_DIR/$LINK_NAME"
+    echo "Installed $INSTALL_DIR/$LINK_NAME -> python3 -m cedit.cli from $REPO_ROOT (needs python3 on PATH)."
 else
     if [ ! -d "$REPO_ROOT/dist/cedit-cli" ]; then
         echo "No dist/cedit-cli build found - building it first ..."

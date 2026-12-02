@@ -16,8 +16,8 @@ from unittest import mock
 
 from Crypto.Cipher import Blowfish
 
-from games import mhw
-from lib.mhw_crypto import KEY_ROD_INSE, SLOT_REGIONS, decrypt_rod_inse
+from cedit.games import mhw
+from cedit.lib.mhw_crypto import KEY_ROD_INSE, SLOT_REGIONS, decrypt_rod_inse
 
 
 def _blank_buffer():
@@ -484,7 +484,7 @@ class TestProfileWiring(unittest.TestCase):
         self.assertIsNotNone(mhw.PROFILE.custom_launcher)
 
     def test_registered_in_games_registry(self):
-        from games import get_game
+        from cedit.games import get_game
         self.assertIs(get_game("mhw"), mhw.PROFILE)
 
     def test_custom_launcher_defers_pyside6_import(self):

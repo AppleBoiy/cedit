@@ -14,7 +14,7 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from lib import dredge_client as bridge
+from cedit.lib import dredge_client as bridge
 
 
 class TestGridConfig(unittest.TestCase):

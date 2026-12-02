@@ -12,15 +12,13 @@ import lz4.block
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, ROOT)
-sys.path.insert(0, os.path.join(ROOT, "games"))
 
 # pyrefly: ignore [missing-import]
-import hades as hades_game
+from cedit.games import hades as hades_game
 
 # pyrefly: ignore [missing-import]
-import hades2 as hades2_game
-
-from lib import hades_lib
+from cedit.games import hades2 as hades2_game
+from cedit.lib import hades_lib
 
 
 def create_synthetic_sgb1(

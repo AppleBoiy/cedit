@@ -1,7 +1,7 @@
 [project]
 name = "cedit"
-version = "1.8.0"
-description = "A PySide6 (Qt) save editor for several games, built around per-game profiles under games/"
+dynamic = ["version"]  # read from VERSION, see [tool.setuptools.dynamic]
+description = "A PySide6 (Qt) save editor for several games, built around per-game profiles under cedit/games/"
 readme = "README.txt"
 requires-python = ">=3.10"
 license = { file = "LICENSE.txt" }
@@ -16,11 +16,29 @@ dev = [
     "ruff",
 ]
 
-# VERSION at the repo root stays the single source of truth for cedit's
-# own runtime version (GUI status bar, --version, PyInstaller specs -
-# see `make release`). project.version above is metadata for tooling
-# that expects pyproject to carry one (e.g. `pip show cedit`); bump it
-# alongside VERSION if the two ever need to agree exactly.
+[project.scripts]
+cedit-cli = "cedit.cli:main"
+
+[project.gui-scripts]
+cedit = "cedit.app:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# VERSION at the repo root is the single source of truth for cedit's version: the GUI status bar,
+# --version, the PyInstaller specs (see `make release`) and, through this, `pip show cedit`.
+[tool.setuptools.dynamic]
+version = { file = "VERSION" }
+
+[tool.setuptools.packages.find]
+include = ["cedit*"]
+
+# Data files ship inside the package, next to the modules that read them, so a pip install
+# (e.g. into hub) finds them exactly where a source checkout does.
+[tool.setuptools.package-data]
+cedit = ["data/**/*.json", "data/**/*.md"]
+"cedit.lib" = ["dredge_bridge/*.cs", "dredge_bridge/*.csproj"]
 
 [tool.ruff]
 line-length = 100
@@ -29,7 +47,7 @@ extend-exclude = [
     "build",
     "dist",
     ".venv-build",
-    "lib/dredge_bridge",
+    "cedit/lib/dredge_bridge",
 ]
 
 [tool.ruff.lint]
@@ -48,9 +66,8 @@ ignore = [
 [tool.ruff.lint.per-file-ignores]
 # GUI modules follow Qt's own naming/patterns and often need star-ish wide
 # imports of widget names; keep lint focused on the pure-Python layer.
-"cedit.py" = ["B008"]
-"games/*_window.py" = ["B008"]
-# tests/ deliberately sys.path.insert()s before importing games/lib modules
-# directly (bypassing games/__init__.py, which pulls in PySide6) - see each
-# test file's own docstring for why.
+"cedit/app.py" = ["B008"]
+"cedit/games/*_window.py" = ["B008"]
+# tests/ deliberately sys.path.insert() the repo root before importing the
+# cedit package, so they run from a plain checkout with no install.
 "tests/*.py" = ["E402"]

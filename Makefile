@@ -5,8 +5,8 @@ help: ## Show this list
 	@echo "cedit - available targets:"
 	@grep -E '^[a-zA-Z_-]+:.*## ' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*## "}; {printf "  \033[36m%-14s\033[0m %s\n", $$1, $$2}'
 
-run: ## Launch the GUI (python3 cedit.py) - needs PySide6 (pip install -r requirements.txt)
-	python3 cedit.py
+run: ## Launch the GUI (python3 -m cedit) - needs PySide6 (pip install -r requirements.txt)
+	python3 -m cedit
 
 test: ## Run the full test suite (no PySide6 needed)
 	python3 -m unittest discover -s tests -v

@@ -13,8 +13,8 @@ import re
 from pathlib import Path
 from typing import Any
 
-from lib import hades_lib
-from lib.base import GameProfile
+from cedit.lib import hades_lib
+from cedit.lib.base import GameProfile
 
 _ITEM_NAMES: dict[str, str] | None = None
 

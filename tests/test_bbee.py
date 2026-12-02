@@ -2,10 +2,6 @@
 Unit tests for games/bbee.py + lib/bbee_lib.py + lib/bbee_wire.py - no
 PySide6/display required.
 
-Imports games.bbee directly (bypassing games/__init__.py, which also
-imports games/dredge.py and therefore PySide6), same as test_octopath.py
-and test_dave.py.
-
 The wire-format tests (parse_message/encode_message/edit_ap) operate on
 already-decompressed protobuf bytes and need no external tool. The
 loads()/dumps() tests need the real `lz4` CLI (see lib/bbee_lib.py) since
@@ -25,12 +21,10 @@ import unittest
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, ROOT)
-sys.path.insert(0, os.path.join(ROOT, "games"))
 
-import bbee as bbee_game  # noqa: E402
-
-from lib import bbee_lib  # noqa: E402
-from lib.bbee_wire import Field, WireError, encode_message, parse_message  # noqa: E402
+from cedit.games import bbee as bbee_game  # noqa: E402
+from cedit.lib import bbee_lib  # noqa: E402
+from cedit.lib.bbee_wire import Field, WireError, encode_message, parse_message  # noqa: E402
 
 _HAS_LZ4 = bool(os.environ.get("BBEE_LZ4") or shutil.which("lz4"))
 

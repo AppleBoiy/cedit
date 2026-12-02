@@ -17,7 +17,7 @@ and Tcl/Tk 9.0's Aqua rendering has real performance problems on macOS as of
 early 2026 that aren't fixable from application code. PySide6 ships its own
 Qt build via a normal `pip install`, sidestepping that whole situation.
 
-Folder layout:
+Folder layout (all inside the cedit/ package):
   games/  - one module per game, each exposing a `PROFILE = GameProfile(...)`
   lib/    - shared plugin contract/utilities (lib/base.py) and any game's
             own parsing library too unusual to be config-driven
@@ -36,9 +36,9 @@ GameProfile contract) and registering it in games/__init__.py.
 
 Requires: pip install PySide6
 
-Run:
-  python3 cedit.py
-  python3 cedit.py --game duckov /path/to/Save_1.sav
+Run (from the repo root, or anywhere after `pip install -e .`):
+  python3 -m cedit
+  python3 -m cedit --game duckov /path/to/Save_1.sav
 """
 
 import argparse
@@ -82,8 +82,9 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from games import get_game, list_games
-from lib.base import (
+from cedit import __version__
+from cedit.games import get_game, list_games
+from cedit.lib.base import (
     MAIN_WINDOW_MIN,
     MAIN_WINDOW_SIZE,
     atomic_write_bytes,
@@ -101,27 +102,14 @@ def _resource_path(*parts):
     """Resolve a path that works both running from source and from a
     PyInstaller-built app bundle (which unpacks bundled data under
     sys._MEIPASS instead of next to this script)."""
-    base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+    base = getattr(sys, "_MEIPASS", None) or os.path.dirname(
+        os.path.dirname(os.path.abspath(__file__))  # cedit/app.py -> the repo root
+    )
     return os.path.join(base, *parts)
 
 
-def _read_version():
-    """The VERSION file at the repo root (or bundled alongside the frozen
-    app via packaging/cedit.spec's datas) - the single source of truth
-    also used for packaging/cedit.spec and packaging/cedit_cli.spec's own
-    CFBundleShortVersionString/--version output, so there's one place to
-    bump per release rather than several that can drift out of sync.
-    "dev" if it's missing entirely (e.g. a stripped-down checkout) rather
-    than crashing the whole app over a cosmetic detail."""
-    try:
-        with open(_resource_path("VERSION"), encoding="utf-8") as f:
-            return f.read().strip()
-    except OSError:
-        return "dev"
-
-
 APP_TITLE = "cedit"
-APP_VERSION = _read_version()
+APP_VERSION = __version__
 
 # QSettings organization/app name pair - identifies where recent-files
 # (and any future preferences) get stored via Qt's native per-OS
@@ -1338,7 +1326,7 @@ class BackupManagerDialog(QDialog):
         self.save_path = save_path
         self.setWindowTitle(f"Backup & Snapshot Manager - {os.path.basename(save_path)}")
         self.resize(750, 480)
-        from lib.base import backup_file, list_backups, restore_backup
+        from cedit.lib.base import backup_file, list_backups, restore_backup
         self.list_backups = list_backups
         self.backup_file = backup_file
         self.restore_backup = restore_backup
@@ -1950,14 +1938,14 @@ class SaveEditorWindow(QMainWindow):
         self._set_status(f"Switched to {profile.display_name}.")
 
     def open_fix_texture_dialog(self):
-        from games.hades_window import FixTextureDialog
+        from cedit.games.hades_window import FixTextureDialog
         dialog = FixTextureDialog(self)
         dialog.exec()
         self._update_fix_texture_menu()
 
     def _update_fix_texture_menu(self):
         if hasattr(self, "fix_texture_action") and self.profile.key == "hades2":
-            from lib import hades_lib
+            from cedit.lib import hades_lib
             content_dir = hades_lib.resolve_hades2_content_dir()
             if content_dir:
                 status = hades_lib.get_hades2_texture_status(content_dir)
@@ -2559,7 +2547,7 @@ class SaveEditorWindow(QMainWindow):
 
     def open_hades_suite(self):
         if self.profile.key in ("hades", "hades2"):
-            from games.hades_window import HadesEditorWindow
+            from cedit.games.hades_window import HadesEditorWindow
             win = HadesEditorWindow(self, game_key=self.profile.key, initial_path=self.file_path)
             win.exec()
             if self.file_path and os.path.isfile(self.file_path):

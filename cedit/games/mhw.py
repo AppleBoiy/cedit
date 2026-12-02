@@ -33,8 +33,8 @@ import json
 import struct
 from pathlib import Path
 
-from lib.base import GameProfile
-from lib.mhw_crypto import SLOT_REGIONS, decrypt_save, encrypt_save
+from cedit.lib.base import GameProfile
+from cedit.lib.mhw_crypto import SLOT_REGIONS, decrypt_save, encrypt_save
 
 # data/mhw/item_names.json: itemID -> display name, covering items, ammo,
 # materials, and decorations (they all share one ID space in MHW's own
@@ -507,7 +507,7 @@ def launch(parent):
     # this module (and therefore `import games`, the CLI, and every test
     # that just wants loads/dumps/the inventory hooks) usable with zero
     # PySide6 installed. Only opening the dedicated window itself needs it.
-    from games.mhw_window import launch as _launch
+    from cedit.games.mhw_window import launch as _launch
     _launch(parent)
 
 

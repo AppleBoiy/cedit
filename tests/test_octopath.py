@@ -16,12 +16,7 @@ import unittest
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, ROOT)
-# Import games/octopath.py directly as a top-level module, NOT via the
-# `games` package - games/__init__.py also imports games/dredge.py, which
-# needs PySide6 (a real display), and these tests should run anywhere.
-sys.path.insert(0, os.path.join(ROOT, "games"))
-
-import octopath as octo_game
+from cedit.games import octopath as octo_game
 
 
 def prop(name: str, value: int) -> bytes:

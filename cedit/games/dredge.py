@@ -30,11 +30,11 @@ GameProfile feature that can never be scripted headlessly anyway (DREDGE
 has no loads/dumps to call), so there's nothing lost by deferring it.
 """
 
-from lib.base import GameProfile
+from cedit.lib.base import GameProfile
 
 
 def launch(parent):
-    from games.dredge_window import launch as _launch
+    from cedit.games.dredge_window import launch as _launch
     _launch(parent)
 
 

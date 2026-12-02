@@ -49,14 +49,13 @@ def collect_dir(rel_path):
     return pairs
 
 
-datas = collect_dir("data")
-# At the bundle root (not a subfolder) so cli.py's _read_version() (which
-# joins straight onto sys._MEIPASS) finds it - same convention as
-# cedit.spec's own VERSION entry.
-datas.append((os.path.join(REPO_ROOT, "VERSION"), "."))
+datas = collect_dir(os.path.join("cedit", "data"))
+# Inside the cedit package, where cedit/__init__.py's _read_version() looks
+# first - same convention as cedit.spec's own VERSION entry.
+datas.append((os.path.join(REPO_ROOT, "VERSION"), "cedit"))
 
 a = Analysis(
-    [os.path.join(REPO_ROOT, "cli.py")],
+    [os.path.join(REPO_ROOT, "cedit", "cli.py")],
     pathex=[REPO_ROOT],
     binaries=[],
     datas=datas,
@@ -67,7 +66,7 @@ a = Analysis(
     # DREDGE has no CLI support anyway (see cli.py's _require_scriptable) -
     # this just stops PyInstaller's analysis from following that dead-end
     # import edge into PySide6/shiboken6 at all.
-    excludes=["games.dredge_window", "PySide6", "shiboken6"],
+    excludes=["cedit.games.dredge_window", "PySide6", "shiboken6"],
     win_no_prefer_redirects=False,
     win_private_assemblies=False,
     cipher=block_cipher,

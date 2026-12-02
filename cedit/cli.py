@@ -27,12 +27,12 @@ Examples:
 """
 import argparse
 import json
-import os
 import sys
 from pathlib import Path
 
-from games import get_game, list_games
-from lib.base import (
+from cedit import __version__
+from cedit.games import get_game, list_games
+from cedit.lib.base import (
     atomic_write_bytes,
     atomic_write_text,
     backup_file,
@@ -41,22 +41,6 @@ from lib.base import (
     set_by_path,
     smart_parse,
 )
-
-
-def _read_version():
-    """VERSION at the repo root, or bundled alongside cedit-cli via
-    packaging/cedit_cli.spec's datas - see cedit.py's identical helper
-    (not shared/imported: this file deliberately has zero dependency on
-    cedit.py, which would drag in PySide6-adjacent module-level code)."""
-    base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
-    try:
-        with open(os.path.join(base, "VERSION"), encoding="utf-8") as f:
-            return f.read().strip()
-    except OSError:
-        return "dev"
-
-
-__version__ = _read_version()
 
 
 class CliError(Exception):

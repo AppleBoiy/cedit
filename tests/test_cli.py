@@ -19,7 +19,7 @@ from contextlib import redirect_stdout
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, ROOT)
 
-import cli  # noqa: E402
+from cedit import cli  # noqa: E402
 
 
 def fixture():
@@ -82,18 +82,18 @@ class TestGamesImportsWithoutPySide6(unittest.TestCase):
                 raise ImportError(f"blocked: {name}")
             return real_import(name, *args, **kwargs)
 
-        for mod in ("games", "games.dredge", "games.dredge_window"):
+        for mod in ("cedit.games", "cedit.games.dredge", "cedit.games.dredge_window"):
             sys.modules.pop(mod, None)
 
         builtins.__import__ = blocking_import
         try:
-            import games
+            import cedit.games as games
             profiles = games.list_games()
         finally:
             builtins.__import__ = real_import
-            for mod in ("games", "games.dredge", "games.dredge_window"):
+            for mod in ("cedit.games", "cedit.games.dredge", "cedit.games.dredge_window"):
                 sys.modules.pop(mod, None)
-            import games  # noqa: F401 - restore normal state for later tests
+            import cedit.games  # noqa: F401 - restore normal state for later tests
 
         self.assertIn("dredge", [p.key for p in profiles])
 

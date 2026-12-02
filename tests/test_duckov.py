@@ -2,10 +2,6 @@
 Unit tests for games/duckov.py's spawn_item support - pure Python, no
 PySide6/display required.
 
-Imports games.duckov directly (bypassing games/__init__.py, which also
-imports games/dredge.py and therefore PySide6), same pattern as the other
-games/*.py test modules.
-
 The fixture below is a minimal but structurally faithful synthetic save
 (not a real player's save file) - reverse-engineered from a real Escape
 from Duckov save's Item/MainCharacterItemData, Inventory/PlayerStorage,
@@ -22,10 +18,9 @@ import unittest
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, ROOT)
-sys.path.insert(0, os.path.join(ROOT, "games"))
 
 # pyrefly: ignore [missing-import]
-import duckov as duckov_game
+from cedit.games import duckov as duckov_game
 
 
 def fixture():

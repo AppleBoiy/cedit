@@ -27,7 +27,14 @@ import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 
-from lib.bbee_wire import Field, WireError, bytes_fields, encode_message, one_bytes, parse_message
+from cedit.lib.bbee_wire import (
+    Field,
+    WireError,
+    bytes_fields,
+    encode_message,
+    one_bytes,
+    parse_message,
+)
 
 LZ4_MAGIC = b"\x04\x22\x4d\x18"
 CURRENCY_MODEL = "ModelPlayerNewCurrencyPack"

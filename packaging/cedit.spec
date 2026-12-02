@@ -32,12 +32,12 @@ def collect_dir(rel_path):
 
 
 def collect_dredge_bridge_sources():
-    """lib/dredge_bridge/ contains vendored C# source (.cs/.csproj) that the
+    """cedit/lib/dredge_bridge/ contains vendored C# source (.cs/.csproj) that the
     app builds itself on first use of a DREDGE save - bundle the source,
     not bin/ or obj/ (those are gitignored build output regenerated
     per-machine by `dotnet build`)."""
     pairs = []
-    src_dir = os.path.join(REPO_ROOT, "lib", "dredge_bridge")
+    src_dir = os.path.join(REPO_ROOT, "cedit", "lib", "dredge_bridge")
     if not os.path.isdir(src_dir):
         return pairs
     for root, dirs, files in os.walk(src_dir):
@@ -54,22 +54,23 @@ with open(os.path.join(REPO_ROOT, "VERSION"), encoding="utf-8") as _f:
 
 datas = [
     (os.path.join(REPO_ROOT, "packaging", "icon.png"), "packaging"),
-    # At the bundle root (not a subfolder) so _resource_path("VERSION")
-    # in cedit.py (which joins straight onto sys._MEIPASS) finds it.
-    (os.path.join(REPO_ROOT, "VERSION"), "."),
+    # Inside the cedit package, where cedit/__init__.py's _read_version()
+    # looks first (not the bundle root, which belongs to whatever app
+    # bundles cedit).
+    (os.path.join(REPO_ROOT, "VERSION"), "cedit"),
 ]
-datas += collect_dir("data")
+datas += collect_dir(os.path.join("cedit", "data"))
 datas += collect_dredge_bridge_sources()
 
 a = Analysis(
-    [os.path.join(REPO_ROOT, "cedit.py")],
+    [os.path.join(REPO_ROOT, "cedit", "__main__.py")],
     pathex=[REPO_ROOT],
     binaries=[],
     datas=datas,
-    # games/dredge.py imports games.dredge_window lazily (inside a function,
+    # cedit/games/dredge.py imports cedit.games.dredge_window lazily (inside a function,
     # not at module level - see its own docstring for why), so PyInstaller's
     # static import scan can miss it; spell it out explicitly here.
-    hiddenimports=["games.dredge_window", "lz4", "lz4.block"],
+    hiddenimports=["cedit.games.dredge_window", "lz4", "lz4.block"],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],

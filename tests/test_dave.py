@@ -1,10 +1,6 @@
 """
 Unit tests for games/dave.py - pure Python, no PySide6/display required.
 
-Imports games.dave directly (bypassing games/__init__.py, which also
-imports games/dredge.py and therefore PySide6) the same way
-test_octopath.py does for games/octopath.py.
-
 Run:
     python3 -m unittest discover -s tests -v
 """
@@ -16,9 +12,8 @@ from unittest import mock
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, ROOT)
-sys.path.insert(0, os.path.join(ROOT, "games"))
 
-import dave as dave_game  # noqa: E402
+from cedit.games import dave as dave_game  # noqa: E402
 
 
 class TestCodecRoundTrip(unittest.TestCase):
@@ -126,7 +121,7 @@ class TestPreSaveCheck(unittest.TestCase):
 
 class TestItemNamesCatalog(unittest.TestCase):
     def test_catalog_file_is_valid_json_with_entries(self):
-        path = os.path.join(ROOT, "data", "dave", "item_names.json")
+        path = os.path.join(ROOT, "cedit", "data", "dave", "item_names.json")
         with open(path, encoding="utf-8") as f:
             catalog = json.load(f)
         self.assertIsInstance(catalog, dict)

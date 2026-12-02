@@ -23,7 +23,7 @@ window both show the looked-up name next to it wherever one's known.
 import json
 from pathlib import Path
 
-from lib.base import GameProfile
+from cedit.lib.base import GameProfile
 
 # Path(__file__).resolve() (not os.path.dirname(__file__) + "..") because
 # under a PyInstaller bundle, games/*.py is embedded straight into the

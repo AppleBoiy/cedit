@@ -37,10 +37,10 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from games import hades as hades_profile
-from games import hades2 as hades2_profile
-from lib import hades_lib
-from lib.base import GAME_WINDOW_MIN, GAME_WINDOW_SIZE, backup_file
+from cedit.games import hades as hades_profile
+from cedit.games import hades2 as hades2_profile
+from cedit.lib import hades_lib
+from cedit.lib.base import GAME_WINDOW_MIN, GAME_WINDOW_SIZE, backup_file
 
 HADES2_SECTIONS = [
     {

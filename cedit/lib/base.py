@@ -35,7 +35,7 @@ loaded with `GameProfile.from_config(...)`:
 and a two-line games/<name>.py that just points at it:
 
     from pathlib import Path
-    from lib.base import GameProfile
+    from cedit.lib.base import GameProfile
     PROFILE = GameProfile.from_config(
         Path(__file__).resolve().parent.parent / "data" / "yourgame.json"
     )

@@ -25,7 +25,7 @@ import os
 import subprocess
 from pathlib import Path
 
-from lib.base import GameProfile
+from cedit.lib.base import GameProfile
 
 _KEY = [ord(c) for c in "GameData"]
 

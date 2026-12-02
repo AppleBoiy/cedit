@@ -40,8 +40,8 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from games import mhw
-from lib.base import GAME_WINDOW_MIN, GAME_WINDOW_SIZE, backup_file
+from cedit.games import mhw
+from cedit.lib.base import GAME_WINDOW_MIN, GAME_WINDOW_SIZE, backup_file
 
 _HUNTER_FIELDS = [
     ("name", "Name", str),

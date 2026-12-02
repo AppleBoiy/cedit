@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 import glob
 
-from lib.base import (
+from cedit.lib.base import (
     GameProfile,
     apply_text_quirks,
     atomic_write_bytes,
@@ -314,7 +314,7 @@ if __name__ == "__main__":
         import os
         import tempfile
 
-        from lib.base import backup_file, list_backups, restore_backup
+        from cedit.lib.base import backup_file, list_backups, restore_backup
 
         with tempfile.TemporaryDirectory() as td:
             save_path = os.path.join(td, "Save_1.sav")

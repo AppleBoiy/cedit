@@ -54,8 +54,8 @@ verify-before-write discipline (see dumps() below).
 import os
 import struct
 
-from lib import octopath_lib as octo_lib
-from lib.base import GameProfile
+from cedit.lib import octopath_lib as octo_lib
+from cedit.lib.base import GameProfile
 
 DEFAULT_SAVE_DIRS = [
     "~/Documents/My Games/Octopath_Traveler",

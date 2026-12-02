@@ -41,8 +41,8 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from lib import dredge_client as bridge
-from lib.base import GAME_WINDOW_MIN, GAME_WINDOW_SIZE
+from cedit.lib import dredge_client as bridge
+from cedit.lib.base import GAME_WINDOW_MIN, GAME_WINDOW_SIZE
 
 CONTAINERS = ["inventory", "storage", "overflowStorage", "nonSpatialItems"]
 VARIABLE_GROUPS = ["decimals", "integers", "floats", "strings", "booleans"]
