@@ -1,0 +1,4220 @@
+{
+  "1001": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 400
+      },
+      {
+        "label": "Critical",
+        "value": 150
+      }
+    ],
+    "effect": "Increases physical damage."
+  },
+  "1002": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 380
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 120
+      }
+    ],
+    "effect": "Increases fire damage."
+  },
+  "1003": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 240
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 220
+      },
+      {
+        "label": "Critical",
+        "value": 40
+      }
+    ]
+  },
+  "1004": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 310
+      },
+      {
+        "label": "Speed",
+        "value": 120
+      }
+    ],
+    "effect": "Attack may inflict physical attack up."
+  },
+  "1005": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 299
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 120
+      }
+    ],
+    "effect": "All successful attacks are critical hits."
+  },
+  "1006": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 273
+      },
+      {
+        "label": "Critical",
+        "value": 120
+      }
+    ]
+  },
+  "1007": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 251
+      },
+      {
+        "label": "Accuracy",
+        "value": 100
+      }
+    ]
+  },
+  "1008": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 235
+      },
+      {
+        "label": "Evasion",
+        "value": 100
+      }
+    ],
+    "effect": "Attack may inflict confusion."
+  },
+  "1009": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 219
+      },
+      {
+        "label": "Accuracy",
+        "value": 98
+      }
+    ]
+  },
+  "1010": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 222
+      },
+      {
+        "label": "Speed",
+        "value": 100
+      }
+    ]
+  },
+  "1011": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 212
+      },
+      {
+        "label": "Critical",
+        "value": 80
+      }
+    ]
+  },
+  "1012": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 198
+      },
+      {
+        "label": "Critical",
+        "value": 90
+      }
+    ]
+  },
+  "1013": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 185
+      },
+      {
+        "label": "Accuracy",
+        "value": 80
+      }
+    ],
+    "effect": "Attack may inflict sleep."
+  },
+  "1014": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 166
+      },
+      {
+        "label": "Speed",
+        "value": 92
+      }
+    ]
+  },
+  "1015": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 152
+      },
+      {
+        "label": "Critical",
+        "value": 84
+      }
+    ]
+  },
+  "1016": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 200
+      }
+    ],
+    "effect": "Attack may inflict physical attack down."
+  },
+  "1017": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 140
+      },
+      {
+        "label": "Speed",
+        "value": 88
+      }
+    ]
+  },
+  "1018": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 132
+      },
+      {
+        "label": "Speed",
+        "value": 80
+      }
+    ]
+  },
+  "1019": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 120
+      },
+      {
+        "label": "Accuracy",
+        "value": 78
+      }
+    ]
+  },
+  "1020": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 115
+      },
+      {
+        "label": "Critical",
+        "value": 70
+      }
+    ]
+  },
+  "1021": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 108
+      },
+      {
+        "label": "Critical",
+        "value": 50
+      }
+    ],
+    "effect": "Attack may inflict confusion."
+  },
+  "1022": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 102
+      },
+      {
+        "label": "Accuracy",
+        "value": 70
+      }
+    ]
+  },
+  "1023": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 92
+      },
+      {
+        "label": "Speed",
+        "value": 60
+      }
+    ]
+  },
+  "1024": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 85
+      },
+      {
+        "label": "Critical",
+        "value": 30
+      }
+    ]
+  },
+  "1025": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 80
+      },
+      {
+        "label": "Accuracy",
+        "value": 60
+      }
+    ]
+  },
+  "1026": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 60
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 60
+      }
+    ]
+  },
+  "1027": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 60
+      },
+      {
+        "label": "Speed",
+        "value": 40
+      }
+    ],
+    "effect": "Attack may inflict physical defense down."
+  },
+  "1028": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 65
+      },
+      {
+        "label": "Speed",
+        "value": 4
+      }
+    ]
+  },
+  "1029": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 52
+      },
+      {
+        "label": "Speed",
+        "value": 30
+      }
+    ]
+  },
+  "1030": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 34
+      },
+      {
+        "label": "Accuracy",
+        "value": 40
+      }
+    ],
+    "effect": "Attack may inflict sleep."
+  },
+  "1031": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 28
+      },
+      {
+        "label": "Speed",
+        "value": 22
+      }
+    ]
+  },
+  "1032": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 22
+      },
+      {
+        "label": "Speed",
+        "value": 18
+      }
+    ]
+  },
+  "1033": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 8
+      },
+      {
+        "label": "Speed",
+        "value": 2
+      }
+    ]
+  },
+  "1101": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 390
+      },
+      {
+        "label": "Critical",
+        "value": 148
+      }
+    ],
+    "effect": "Attack may inflict blindness."
+  },
+  "1102": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 150
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 380
+      }
+    ],
+    "effect": "Increases wind damage."
+  },
+  "1103": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 355
+      },
+      {
+        "label": "Critical",
+        "value": 151
+      }
+    ]
+  },
+  "1104": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 120
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 363
+      },
+      {
+        "label": "Evasion",
+        "value": 48
+      }
+    ]
+  },
+  "1105": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 320
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 303
+      },
+      {
+        "label": "Speed",
+        "value": -98
+      }
+    ]
+  },
+  "1106": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 275
+      },
+      {
+        "label": "Speed",
+        "value": 126
+      }
+    ],
+    "effect": "Attack may inflict confusion."
+  },
+  "1107": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 262
+      },
+      {
+        "label": "Critical",
+        "value": 122
+      }
+    ]
+  },
+  "1108": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 121
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 252
+      }
+    ]
+  },
+  "1109": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 228
+      },
+      {
+        "label": "Critical",
+        "value": 115
+      }
+    ]
+  },
+  "1110": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 212
+      },
+      {
+        "label": "Speed",
+        "value": 99
+      }
+    ]
+  },
+  "1111": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 196
+      },
+      {
+        "label": "Speed",
+        "value": 92
+      }
+    ]
+  },
+  "1112": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 200
+      },
+      {
+        "label": "Accuracy",
+        "value": 88
+      }
+    ],
+    "effect": "Attack may inflict evasion down."
+  },
+  "1113": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 180
+      },
+      {
+        "label": "Critical",
+        "value": 88
+      }
+    ]
+  },
+  "1114": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 96
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 162
+      }
+    ]
+  },
+  "1115": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 142
+      },
+      {
+        "label": "Speed",
+        "value": 84
+      }
+    ]
+  },
+  "1116": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 128
+      },
+      {
+        "label": "Critical",
+        "value": 71
+      }
+    ],
+    "effect": "Attack may inflict blindness."
+  },
+  "1117": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 104
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 173
+      }
+    ]
+  },
+  "1118": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 112
+      },
+      {
+        "label": "Critical",
+        "value": 66
+      }
+    ]
+  },
+  "1119": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 96
+      },
+      {
+        "label": "Critical",
+        "value": 53
+      }
+    ]
+  },
+  "1120": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 111
+      },
+      {
+        "label": "Accuracy",
+        "value": -30
+      }
+    ]
+  },
+  "1121": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 81
+      },
+      {
+        "label": "Speed",
+        "value": 31
+      }
+    ]
+  },
+  "1122": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 72
+      },
+      {
+        "label": "Speed",
+        "value": 6
+      }
+    ],
+    "effect": "Attack may inflict evasion down."
+  },
+  "1123": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 71
+      },
+      {
+        "label": "Critical",
+        "value": 41
+      }
+    ]
+  },
+  "1124": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 56
+      },
+      {
+        "label": "Speed",
+        "value": 24
+      }
+    ]
+  },
+  "1125": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 36
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 38
+      }
+    ]
+  },
+  "1126": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 34
+      },
+      {
+        "label": "Speed",
+        "value": 10
+      }
+    ]
+  },
+  "1127": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 38
+      }
+    ],
+    "effect": "Attack may inflict speed down."
+  },
+  "1128": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 23
+      },
+      {
+        "label": "Speed",
+        "value": 6
+      }
+    ]
+  },
+  "1129": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 8
+      },
+      {
+        "label": "Speed",
+        "value": 2
+      }
+    ]
+  },
+  "1201": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 380
+      },
+      {
+        "label": "Evasion",
+        "value": 140
+      }
+    ],
+    "effect": "Attack may inflict accuracy down."
+  },
+  "1202": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 199
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 346
+      }
+    ],
+    "effect": "Increases fire damage."
+  },
+  "1203": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 332
+      },
+      {
+        "label": "Speed",
+        "value": 132
+      }
+    ],
+    "effect": "Attack may inflict poison."
+  },
+  "1204": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 167
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 299
+      }
+    ],
+    "effect": "Increases dark damage."
+  },
+  "1205": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 285
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 155
+      }
+    ],
+    "effect": "Reduces fire and dark damage."
+  },
+  "1206": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 263
+      },
+      {
+        "label": "Evasion",
+        "value": 129
+      }
+    ]
+  },
+  "1207": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 128
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 242
+      }
+    ]
+  },
+  "1208": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 242
+      },
+      {
+        "label": "Speed",
+        "value": 128
+      }
+    ],
+    "effect": "Attack may inflict confusion."
+  },
+  "1209": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 202
+      },
+      {
+        "label": "Critical",
+        "value": 123
+      }
+    ]
+  },
+  "1210": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 196
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 119
+      }
+    ]
+  },
+  "1211": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 98
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 188
+      }
+    ]
+  },
+  "1212": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 172
+      },
+      {
+        "label": "Evasion",
+        "value": 101
+      }
+    ],
+    "effect": "Attack may inflict physical attack down."
+  },
+  "1213": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 166
+      },
+      {
+        "label": "Speed",
+        "value": 98
+      }
+    ]
+  },
+  "1214": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 162
+      },
+      {
+        "label": "Critical",
+        "value": 73
+      }
+    ]
+  },
+  "1215": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 75
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 144
+      }
+    ],
+    "effect": "Attack may inflict sleep."
+  },
+  "1216": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 132
+      },
+      {
+        "label": "Critical",
+        "value": 65
+      }
+    ]
+  },
+  "1217": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 118
+      },
+      {
+        "label": "Speed",
+        "value": 61
+      }
+    ],
+    "effect": "Attack may inflict physical attack down."
+  },
+  "1218": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 98
+      },
+      {
+        "label": "Evasion",
+        "value": 68
+      }
+    ]
+  },
+  "1219": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 88
+      },
+      {
+        "label": "Evasion",
+        "value": 57
+      }
+    ],
+    "effect": "Attack may inflict poison."
+  },
+  "1220": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 82
+      },
+      {
+        "label": "Speed",
+        "value": 58
+      }
+    ]
+  },
+  "1221": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 76
+      },
+      {
+        "label": "Critical",
+        "value": 46
+      }
+    ]
+  },
+  "1222": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 69
+      },
+      {
+        "label": "Evasion",
+        "value": 42
+      }
+    ]
+  },
+  "1223": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 59
+      },
+      {
+        "label": "Evasion",
+        "value": 27
+      }
+    ]
+  },
+  "1224": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 52
+      },
+      {
+        "label": "Evasion",
+        "value": 22
+      }
+    ]
+  },
+  "1225": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 48
+      },
+      {
+        "label": "Speed",
+        "value": 20
+      }
+    ],
+    "effect": "Attack may inflict accuracy down."
+  },
+  "1226": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 32
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 42
+      }
+    ]
+  },
+  "1227": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 26
+      },
+      {
+        "label": "Evasion",
+        "value": 18
+      }
+    ],
+    "effect": "Attack may inflict poison."
+  },
+  "1228": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 20
+      },
+      {
+        "label": "Evasion",
+        "value": 16
+      }
+    ]
+  },
+  "1229": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 7
+      },
+      {
+        "label": "Evasion",
+        "value": 6
+      }
+    ]
+  },
+  "1301": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 350
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 250
+      }
+    ],
+    "effect": "Increases ice and lightning damage."
+  },
+  "1302": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 400
+      },
+      {
+        "label": "Speed",
+        "value": 150
+      }
+    ],
+    "effect": "Attack may inflict elemental defense down."
+  },
+  "1303": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 380
+      },
+      {
+        "label": "Critical",
+        "value": 140
+      }
+    ],
+    "effect": "Attack may inflict poison."
+  },
+  "1304": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 95
+      },
+      {
+        "label": "Accuracy",
+        "value": 198
+      }
+    ],
+    "effect": "Regular attacks strike twice."
+  },
+  "1305": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 391
+      },
+      {
+        "label": "Accuracy",
+        "value": -50
+      },
+      {
+        "label": "Speed",
+        "value": 80
+      }
+    ]
+  },
+  "1306": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 286
+      },
+      {
+        "label": "Critical",
+        "value": 110
+      }
+    ]
+  },
+  "1307": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 100
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 278
+      }
+    ]
+  },
+  "1308": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 265
+      },
+      {
+        "label": "Critical",
+        "value": 100
+      }
+    ]
+  },
+  "1309": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 248
+      },
+      {
+        "label": "Accuracy",
+        "value": 98
+      }
+    ],
+    "effect": "Attack may inflict physical defense down."
+  },
+  "1310": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 112
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 230
+      }
+    ]
+  },
+  "1311": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 221
+      },
+      {
+        "label": "Critical",
+        "value": 86
+      }
+    ]
+  },
+  "1312": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 102
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 211
+      }
+    ]
+  },
+  "1313": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 98
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 206
+      }
+    ]
+  },
+  "1314": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 199
+      },
+      {
+        "label": "Accuracy",
+        "value": 82
+      }
+    ],
+    "effect": "Attack may inflict elemental defense down."
+  },
+  "1315": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 192
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 88
+      }
+    ],
+    "effect": "Increases lightning damage."
+  },
+  "1316": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 186
+      },
+      {
+        "label": "Accuracy",
+        "value": 74
+      }
+    ]
+  },
+  "1317": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 181
+      },
+      {
+        "label": "Critical",
+        "value": 72
+      }
+    ],
+    "effect": "Attack may inflict physical attack down."
+  },
+  "1318": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 156
+      },
+      {
+        "label": "Critical",
+        "value": 64
+      }
+    ]
+  },
+  "1319": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 78
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 147
+      }
+    ]
+  },
+  "1320": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 134
+      },
+      {
+        "label": "Critical",
+        "value": 52
+      }
+    ]
+  },
+  "1321": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 122
+      },
+      {
+        "label": "Critical",
+        "value": 48
+      }
+    ]
+  },
+  "1322": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 62
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 120
+      }
+    ]
+  },
+  "1323": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 113
+      },
+      {
+        "label": "Accuracy",
+        "value": 38
+      }
+    ]
+  },
+  "1324": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 102
+      },
+      {
+        "label": "Accuracy",
+        "value": 44
+      }
+    ]
+  },
+  "1325": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 96
+      },
+      {
+        "label": "Elemental Attack",
+        "value": -20
+      }
+    ],
+    "effect": "Attack may inflict elemental attack down."
+  },
+  "1326": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 70
+      },
+      {
+        "label": "Critical",
+        "value": 14
+      }
+    ]
+  },
+  "1327": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 40
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 98
+      }
+    ],
+    "effect": "Attack may inflict sleep."
+  },
+  "1328": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 76
+      },
+      {
+        "label": "Accuracy",
+        "value": 24
+      }
+    ]
+  },
+  "1329": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 43
+      },
+      {
+        "label": "Accuracy",
+        "value": 12
+      }
+    ]
+  },
+  "1330": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 40
+      },
+      {
+        "label": "Accuracy",
+        "value": 6
+      }
+    ]
+  },
+  "1331": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 36
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 36
+      }
+    ]
+  },
+  "1332": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 24
+      },
+      {
+        "label": "Accuracy",
+        "value": 12
+      }
+    ]
+  },
+  "1333": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 8
+      },
+      {
+        "label": "Accuracy",
+        "value": 4
+      }
+    ]
+  },
+  "1401": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 384
+      },
+      {
+        "label": "Critical",
+        "value": 186
+      }
+    ],
+    "effect": "Attack may inflict physical defense down."
+  },
+  "1402": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 241
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 342
+      }
+    ],
+    "effect": "Increases wind damage."
+  },
+  "1403": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 306
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 245
+      }
+    ],
+    "effect": "Attack may inflict confusion."
+  },
+  "1404": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 276
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 204
+      },
+      {
+        "label": "Critical",
+        "value": 70
+      }
+    ]
+  },
+  "1405": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 282
+      },
+      {
+        "label": "Critical",
+        "value": 121
+      }
+    ],
+    "effect": "Increases the random encounter rate."
+  },
+  "1406": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 219
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 261
+      },
+      {
+        "label": "Accuracy",
+        "value": 115
+      }
+    ]
+  },
+  "1407": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 246
+      },
+      {
+        "label": "Critical",
+        "value": 103
+      }
+    ]
+  },
+  "1408": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 198
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 202
+      },
+      {
+        "label": "Accuracy",
+        "value": 96
+      }
+    ]
+  },
+  "1409": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 229
+      },
+      {
+        "label": "Critical",
+        "value": 95
+      }
+    ],
+    "effect": "Attack may inflict blindness."
+  },
+  "1410": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 178
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 209
+      }
+    ]
+  },
+  "1411": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 182
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 182
+      },
+      {
+        "label": "Critical",
+        "value": 62
+      }
+    ]
+  },
+  "1412": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 192
+      },
+      {
+        "label": "Critical",
+        "value": 85
+      }
+    ],
+    "effect": "Attack may inflict poison."
+  },
+  "1413": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 152
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 176
+      },
+      {
+        "label": "Accuracy",
+        "value": 88
+      }
+    ]
+  },
+  "1414": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 181
+      },
+      {
+        "label": "Critical",
+        "value": 77
+      }
+    ]
+  },
+  "1415": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 101
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 142
+      }
+    ],
+    "effect": "Attack may inflict sleep."
+  },
+  "1416": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 128
+      },
+      {
+        "label": "Critical",
+        "value": 43
+      }
+    ]
+  },
+  "1417": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 108
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 98
+      },
+      {
+        "label": "Accuracy",
+        "value": 74
+      }
+    ]
+  },
+  "1418": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 103
+      },
+      {
+        "label": "Accuracy",
+        "value": 82
+      }
+    ],
+    "effect": "Attack may inflict blindness."
+  },
+  "1419": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 96
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 84
+      },
+      {
+        "label": "Accuracy",
+        "value": 61
+      }
+    ]
+  },
+  "1420": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 105
+      },
+      {
+        "label": "Critical",
+        "value": 22
+      }
+    ]
+  },
+  "1421": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 82
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 72
+      },
+      {
+        "label": "Accuracy",
+        "value": 52
+      }
+    ]
+  },
+  "1422": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 98
+      },
+      {
+        "label": "Critical",
+        "value": 14
+      }
+    ],
+    "effect": "Attack may inflict physical defense down."
+  },
+  "1423": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 69
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 66
+      },
+      {
+        "label": "Accuracy",
+        "value": 44
+      }
+    ]
+  },
+  "1424": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 58
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 62
+      }
+    ]
+  },
+  "1425": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 60
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 30
+      },
+      {
+        "label": "Accuracy",
+        "value": 30
+      }
+    ]
+  },
+  "1426": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 38
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 52
+      }
+    ],
+    "effect": "Attack may inflict elemental attack down."
+  },
+  "1427": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 42
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 34
+      },
+      {
+        "label": "Accuracy",
+        "value": 22
+      }
+    ]
+  },
+  "1428": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 29
+      },
+      {
+        "label": "Accuracy",
+        "value": 33
+      }
+    ]
+  },
+  "1429": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 18
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 16
+      },
+      {
+        "label": "Accuracy",
+        "value": 20
+      }
+    ]
+  },
+  "1430": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 8
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 1
+      },
+      {
+        "label": "Accuracy",
+        "value": 2
+      }
+    ]
+  },
+  "1501": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 212
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 399
+      }
+    ],
+    "effect": "Attack may inflict speed down."
+  },
+  "1502": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 187
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 352
+      }
+    ],
+    "effect": "Increases light damage."
+  },
+  "1503": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 111
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 333
+      },
+      {
+        "label": "Speed",
+        "value": 99
+      }
+    ]
+  },
+  "1504": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 113
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 300
+      }
+    ],
+    "effect": "Attack may inflict poison."
+  },
+  "1505": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 132
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 293
+      }
+    ],
+    "effect": "Increases ice damage."
+  },
+  "1506": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 121
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 289
+      }
+    ]
+  },
+  "1507": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 116
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 268
+      }
+    ],
+    "effect": "Attack may inflict elemental attack down."
+  },
+  "1508": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": -100
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 285
+      },
+      {
+        "label": "Critical",
+        "value": -50
+      }
+    ]
+  },
+  "1509": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 91
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 242
+      }
+    ],
+    "effect": "Attack may inflict elemental defense down."
+  },
+  "1510": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 229
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 112
+      },
+      {
+        "label": "Critical",
+        "value": 86
+      }
+    ]
+  },
+  "1511": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 98
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 216
+      },
+      {
+        "label": "Evasion",
+        "value": 77
+      }
+    ]
+  },
+  "1512": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 196
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 102
+      },
+      {
+        "label": "Critical",
+        "value": 72
+      }
+    ]
+  },
+  "1513": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 98
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 188
+      }
+    ],
+    "effect": "Attack may inflict confusion."
+  },
+  "1514": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 89
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 176
+      },
+      {
+        "label": "Evasion",
+        "value": 62
+      }
+    ]
+  },
+  "1515": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 171
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 98
+      },
+      {
+        "label": "Critical",
+        "value": 60
+      }
+    ]
+  },
+  "1516": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 82
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 158
+      },
+      {
+        "label": "Evasion",
+        "value": 49
+      }
+    ]
+  },
+  "1517": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 152
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 66
+      },
+      {
+        "label": "Critical",
+        "value": 42
+      }
+    ]
+  },
+  "1518": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 71
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 112
+      }
+    ],
+    "effect": "Attack may inflict blindness."
+  },
+  "1519": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 62
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 98
+      }
+    ]
+  },
+  "1520": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 42
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 89
+      },
+      {
+        "label": "Evasion",
+        "value": 26
+      }
+    ]
+  },
+  "1521": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 56
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 92
+      }
+    ],
+    "effect": "Attack may inflict elemental attack down."
+  },
+  "1522": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 76
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 51
+      },
+      {
+        "label": "Critical",
+        "value": 23
+      }
+    ]
+  },
+  "1523": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 16
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 68
+      }
+    ]
+  },
+  "1524": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 68
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 42
+      },
+      {
+        "label": "Critical",
+        "value": 14
+      }
+    ]
+  },
+  "1525": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 78
+      }
+    ],
+    "effect": "Attack may inflict elemental defense down."
+  },
+  "1527": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 24
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 52
+      }
+    ]
+  },
+  "1528": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 18
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 44
+      }
+    ],
+    "effect": "Attack may inflict sleep."
+  },
+  "1529": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 12
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 38
+      },
+      {
+        "label": "Evasion",
+        "value": 10
+      }
+    ]
+  },
+  "1530": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 8
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 24
+      }
+    ]
+  },
+  "1531": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 4
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 22
+      },
+      {
+        "label": "Evasion",
+        "value": 16
+      }
+    ]
+  },
+  "1532": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 56
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 92
+      },
+      {
+        "label": "Critical",
+        "value": 2
+      }
+    ],
+    "effect": "Attack may inflict elemental attack down."
+  },
+  "1601": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 132
+      },
+      {
+        "label": "Evasion",
+        "value": -88
+      }
+    ]
+  },
+  "1602": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 80
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 80
+      },
+      {
+        "label": "Evasion",
+        "value": 178
+      }
+    ]
+  },
+  "1603": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 116
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 133
+      },
+      {
+        "label": "Evasion",
+        "value": -171
+      }
+    ]
+  },
+  "1604": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 102
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 102
+      },
+      {
+        "label": "Evasion",
+        "value": -69
+      }
+    ]
+  },
+  "1605": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 121
+      },
+      {
+        "label": "Evasion",
+        "value": -101
+      }
+    ]
+  },
+  "1606": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 110
+      },
+      {
+        "label": "Evasion",
+        "value": -79
+      }
+    ]
+  },
+  "1607": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 92
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 95
+      },
+      {
+        "label": "Evasion",
+        "value": -95
+      }
+    ]
+  },
+  "1608": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 52
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 58
+      },
+      {
+        "label": "Evasion",
+        "value": 64
+      }
+    ]
+  },
+  "1609": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 76
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 131
+      },
+      {
+        "label": "Evasion",
+        "value": -81
+      }
+    ]
+  },
+  "1610": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 68
+      },
+      {
+        "label": "Evasion",
+        "value": -25
+      }
+    ]
+  },
+  "1611": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 44
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 53
+      },
+      {
+        "label": "Evasion",
+        "value": -20
+      }
+    ]
+  },
+  "1612": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 36
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 74
+      },
+      {
+        "label": "Evasion",
+        "value": -20
+      }
+    ]
+  },
+  "1613": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 21
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 24
+      },
+      {
+        "label": "Evasion",
+        "value": 56
+      }
+    ]
+  },
+  "1614": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 45
+      },
+      {
+        "label": "Evasion",
+        "value": -4
+      }
+    ]
+  },
+  "1615": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 26
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 31
+      }
+    ]
+  },
+  "1616": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 20
+      }
+    ]
+  },
+  "1617": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 13
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 15
+      }
+    ]
+  },
+  "1618": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 3
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 3
+      }
+    ]
+  },
+  "1701": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 180
+      }
+    ]
+  },
+  "1702": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 98
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 162
+      },
+      {
+        "label": "Max SP",
+        "value": 72
+      }
+    ]
+  },
+  "1703": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 112
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 88
+      },
+      {
+        "label": "Physical Defense",
+        "value": 104
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 180
+      }
+    ]
+  },
+  "1704": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 152
+      }
+    ]
+  },
+  "1705": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 115
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 115
+      }
+    ],
+    "effect": "Slightly reduces wind damage."
+  },
+  "1706": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 96
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 133
+      }
+    ],
+    "effect": "Slightly reduces lightning damage."
+  },
+  "1707": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 133
+      }
+    ],
+    "effect": "Slightly reduces light damage."
+  },
+  "1708": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 137
+      }
+    ]
+  },
+  "1709": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 82
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 134
+      }
+    ],
+    "effect": "Restores SP each turn."
+  },
+  "1710": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 103
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 112
+      }
+    ]
+  },
+  "1711": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 108
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 78
+      }
+    ],
+    "effect": "Slightly reduces dark damage."
+  },
+  "1712": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 123
+      }
+    ]
+  },
+  "1713": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 82
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 78
+      },
+      {
+        "label": "Evasion",
+        "value": 111
+      }
+    ]
+  },
+  "1714": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 91
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 96
+      }
+    ]
+  },
+  "1715": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 79
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 104
+      },
+      {
+        "label": "Max SP",
+        "value": 53
+      }
+    ]
+  },
+  "1716": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 98
+      },
+      {
+        "label": "Elemental Attack",
+        "value": 61
+      },
+      {
+        "label": "Physical Defense",
+        "value": 68
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 112
+      }
+    ]
+  },
+  "1717": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 82
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 58
+      }
+    ],
+    "effect": "Restores HP each turn."
+  },
+  "1718": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 78
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 73
+      },
+      {
+        "label": "Critical",
+        "value": 53
+      }
+    ]
+  },
+  "1719": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 89
+      }
+    ]
+  },
+  "1720": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 71
+      }
+    ]
+  },
+  "1721": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 61
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 79
+      }
+    ]
+  },
+  "1722": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 50
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 58
+      },
+      {
+        "label": "Speed",
+        "value": 78
+      }
+    ]
+  },
+  "1723": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 48
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 54
+      },
+      {
+        "label": "Evasion",
+        "value": 79
+      }
+    ]
+  },
+  "1724": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 56
+      },
+      {
+        "label": "Physical Defense",
+        "value": 54
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 96
+      }
+    ]
+  },
+  "1725": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 52
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 88
+      },
+      {
+        "label": "Max SP",
+        "value": 36
+      }
+    ]
+  },
+  "1726": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 55
+      }
+    ]
+  },
+  "1727": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 38
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 42
+      },
+      {
+        "label": "Evasion",
+        "value": 47
+      }
+    ]
+  },
+  "1728": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 36
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 48
+      },
+      {
+        "label": "Max SP",
+        "value": 21
+      }
+    ]
+  },
+  "1729": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 38
+      },
+      {
+        "label": "Physical Defense",
+        "value": 40
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 52
+      }
+    ]
+  },
+  "1730": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 35
+      }
+    ]
+  },
+  "1731": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 26
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 30
+      },
+      {
+        "label": "Critical",
+        "value": 21
+      }
+    ]
+  },
+  "1732": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 15
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 20
+      },
+      {
+        "label": "Evasion",
+        "value": 31
+      }
+    ]
+  },
+  "1733": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 25
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 28
+      }
+    ]
+  },
+  "1734": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 15
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 25
+      },
+      {
+        "label": "Max SP",
+        "value": 15
+      }
+    ]
+  },
+  "1735": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 29
+      }
+    ]
+  },
+  "1736": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 10
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 18
+      },
+      {
+        "label": "Max SP",
+        "value": 10
+      }
+    ]
+  },
+  "1737": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 20
+      }
+    ]
+  },
+  "1738": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 15
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 15
+      }
+    ]
+  },
+  "1739": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 8
+      },
+      {
+        "label": "Physical Defense",
+        "value": 9
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 21
+      }
+    ]
+  },
+  "1740": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 4
+      }
+    ]
+  },
+  "1741": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 3
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 3
+      }
+    ]
+  },
+  "1742": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 3
+      },
+      {
+        "label": "Physical Defense",
+        "value": 2
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 5
+      }
+    ]
+  },
+  "1801": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 300
+      }
+    ]
+  },
+  "1802": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 205
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 205
+      }
+    ]
+  },
+  "1803": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 126
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 317
+      },
+      {
+        "label": "Max SP",
+        "value": 56
+      }
+    ]
+  },
+  "1804": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 235
+      },
+      {
+        "label": "Critical",
+        "value": 108
+      }
+    ]
+  },
+  "1805": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 183
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 185
+      }
+    ]
+  },
+  "1806": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 122
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 134
+      },
+      {
+        "label": "Evasion",
+        "value": 166
+      }
+    ]
+  },
+  "1807": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 50
+      },
+      {
+        "label": "Physical Defense",
+        "value": 107
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 282
+      }
+    ]
+  },
+  "1808": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 212
+      }
+    ],
+    "effect": "Slightly reduces ice damage."
+  },
+  "1809": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 158
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 78
+      }
+    ],
+    "effect": "Slightly reduces fire damage."
+  },
+  "1810": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 136
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 155
+      }
+    ],
+    "effect": "Restores HP each turn."
+  },
+  "1811": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 108
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 186
+      },
+      {
+        "label": "Max SP",
+        "value": 42
+      }
+    ]
+  },
+  "1812": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 121
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 132
+      },
+      {
+        "label": "Critical",
+        "value": 129
+      }
+    ]
+  },
+  "1813": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 202
+      }
+    ]
+  },
+  "1814": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 116
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 128
+      },
+      {
+        "label": "Max HP",
+        "value": 617
+      }
+    ]
+  },
+  "1815": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 173
+      }
+    ]
+  },
+  "1816": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 140
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 154
+      }
+    ]
+  },
+  "1817": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 120
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 132
+      }
+    ]
+  },
+  "1818": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 42
+      },
+      {
+        "label": "Physical Defense",
+        "value": 90
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 116
+      }
+    ]
+  },
+  "1819": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 102
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 114
+      },
+      {
+        "label": "Evasion",
+        "value": 147
+      }
+    ]
+  },
+  "1820": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 99
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 198
+      },
+      {
+        "label": "Max SP",
+        "value": 35
+      }
+    ]
+  },
+  "1821": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 82
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 167
+      }
+    ]
+  },
+  "1822": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 88
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 108
+      },
+      {
+        "label": "Speed",
+        "value": 72
+      }
+    ]
+  },
+  "1823": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 112
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 112
+      }
+    ]
+  },
+  "1824": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 102
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 121
+      }
+    ],
+    "effect": "Restores SP each turn."
+  },
+  "1825": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 122
+      }
+    ]
+  },
+  "1826": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 98
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 112
+      },
+      {
+        "label": "Critical",
+        "value": 96
+      }
+    ]
+  },
+  "1827": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 90
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 102
+      }
+    ]
+  },
+  "1828": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 78
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 84
+      },
+      {
+        "label": "Evasion",
+        "value": 82
+      }
+    ]
+  },
+  "1829": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 36
+      },
+      {
+        "label": "Physical Defense",
+        "value": 72
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 125
+      }
+    ]
+  },
+  "1830": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 92
+      }
+    ]
+  },
+  "1831": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 86
+      }
+    ]
+  },
+  "1832": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 80
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 100
+      }
+    ]
+  },
+  "1834": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 43
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 82
+      },
+      {
+        "label": "Max SP",
+        "value": 21
+      }
+    ]
+  },
+  "1835": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 39
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 43
+      },
+      {
+        "label": "Evasion",
+        "value": 51
+      }
+    ]
+  },
+  "1836": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 50
+      }
+    ]
+  },
+  "1837": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 42
+      }
+    ]
+  },
+  "1839": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 30
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 39
+      },
+      {
+        "label": "Max HP",
+        "value": 98
+      }
+    ]
+  },
+  "1841": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 14
+      },
+      {
+        "label": "Physical Defense",
+        "value": 24
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 64
+      }
+    ]
+  },
+  "1842": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 20
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 28
+      },
+      {
+        "label": "Evasion",
+        "value": 42
+      }
+    ]
+  },
+  "1843": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 24
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 26
+      },
+      {
+        "label": "Speed",
+        "value": 22
+      }
+    ]
+  },
+  "1844": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 20
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 22
+      },
+      {
+        "label": "Max SP",
+        "value": 12
+      }
+    ]
+  },
+  "1845": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 28
+      }
+    ]
+  },
+  "1847": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 8
+      },
+      {
+        "label": "Physical Defense",
+        "value": 13
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 33
+      }
+    ]
+  },
+  "1848": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 7
+      }
+    ]
+  },
+  "1849": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 4
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 5
+      }
+    ]
+  },
+  "1850": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 3
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 3
+      },
+      {
+        "label": "Critical",
+        "value": 129
+      },
+      {
+        "label": "Max SP",
+        "value": 56
+      }
+    ]
+  },
+  "1901": {
+    "effect": "Prevents random enemy encounters."
+  },
+  "1903": {
+    "effect": "Increases the random encounter rate."
+  },
+  "1904": {
+    "effect": "Increases EXP earned."
+  },
+  "1905": {
+    "effect": "Increases JP earned."
+  },
+  "1906": {
+    "effect": "Restores SP each turn."
+  },
+  "1907": {
+    "effect": "Restores HP each turn."
+  },
+  "1908": {
+    "stats": [
+      {
+        "label": "Max HP",
+        "value": 600
+      }
+    ]
+  },
+  "1909": {
+    "stats": [
+      {
+        "label": "Max SP",
+        "value": 50
+      }
+    ]
+  },
+  "1910": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 65
+      },
+      {
+        "label": "Physical Defense",
+        "value": 50
+      }
+    ]
+  },
+  "1911": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 65
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 50
+      }
+    ]
+  },
+  "1912": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 100
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 100
+      }
+    ]
+  },
+  "1913": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 30
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 30
+      }
+    ]
+  },
+  "1914": {
+    "stats": [
+      {
+        "label": "Physical Attack",
+        "value": 50
+      }
+    ]
+  },
+  "1915": {
+    "stats": [
+      {
+        "label": "Elemental Attack",
+        "value": 100
+      }
+    ]
+  },
+  "1916": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 65
+      }
+    ]
+  },
+  "1917": {
+    "stats": [
+      {
+        "label": "Elemental Defense",
+        "value": 65
+      }
+    ]
+  },
+  "1918": {
+    "stats": [
+      {
+        "label": "Max HP",
+        "value": 1000
+      }
+    ]
+  },
+  "1919": {
+    "stats": [
+      {
+        "label": "Max SP",
+        "value": 80
+      }
+    ]
+  },
+  "1920": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 80
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 80
+      }
+    ]
+  },
+  "1921": {
+    "stats": [
+      {
+        "label": "Accuracy",
+        "value": 80
+      }
+    ]
+  },
+  "1922": {
+    "stats": [
+      {
+        "label": "Evasion",
+        "value": 80
+      }
+    ]
+  },
+  "1923": {
+    "stats": [
+      {
+        "label": "Speed",
+        "value": 80
+      }
+    ]
+  },
+  "1924": {
+    "stats": [
+      {
+        "label": "Critical",
+        "value": 80
+      }
+    ]
+  },
+  "1925": {
+    "stats": [
+      {
+        "label": "Max HP",
+        "value": 500
+      }
+    ]
+  },
+  "1926": {
+    "stats": [
+      {
+        "label": "Max SP",
+        "value": 50
+      }
+    ]
+  },
+  "1927": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 50
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 50
+      }
+    ]
+  },
+  "1928": {
+    "stats": [
+      {
+        "label": "Accuracy",
+        "value": 50
+      }
+    ]
+  },
+  "1929": {
+    "stats": [
+      {
+        "label": "Evasion",
+        "value": 50
+      }
+    ]
+  },
+  "1930": {
+    "stats": [
+      {
+        "label": "Speed",
+        "value": 50
+      }
+    ]
+  },
+  "1931": {
+    "stats": [
+      {
+        "label": "Critical",
+        "value": 50
+      }
+    ]
+  },
+  "1932": {
+    "stats": [
+      {
+        "label": "Max HP",
+        "value": 200
+      }
+    ]
+  },
+  "1933": {
+    "stats": [
+      {
+        "label": "Max SP",
+        "value": 30
+      }
+    ]
+  },
+  "1934": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 20
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 20
+      }
+    ]
+  },
+  "1935": {
+    "stats": [
+      {
+        "label": "Accuracy",
+        "value": 20
+      }
+    ]
+  },
+  "1936": {
+    "stats": [
+      {
+        "label": "Evasion",
+        "value": 20
+      }
+    ]
+  },
+  "1937": {
+    "stats": [
+      {
+        "label": "Speed",
+        "value": 20
+      }
+    ]
+  },
+  "1938": {
+    "stats": [
+      {
+        "label": "Critical",
+        "value": 20
+      }
+    ]
+  },
+  "1939": {
+    "stats": [
+      {
+        "label": "Max HP",
+        "value": 50
+      }
+    ]
+  },
+  "1940": {
+    "stats": [
+      {
+        "label": "Max SP",
+        "value": 10
+      }
+    ]
+  },
+  "1941": {
+    "stats": [
+      {
+        "label": "Physical Defense",
+        "value": 10
+      },
+      {
+        "label": "Elemental Defense",
+        "value": 10
+      }
+    ]
+  },
+  "1942": {
+    "stats": [
+      {
+        "label": "Accuracy",
+        "value": 10
+      }
+    ]
+  },
+  "1943": {
+    "stats": [
+      {
+        "label": "Evasion",
+        "value": 10
+      }
+    ]
+  },
+  "1944": {
+    "stats": [
+      {
+        "label": "Speed",
+        "value": 10
+      }
+    ]
+  },
+  "1945": {
+    "stats": [
+      {
+        "label": "Critical",
+        "value": 10
+      }
+    ]
+  },
+  "1946": {
+    "effect": "Slightly reduces fire and light damage."
+  },
+  "1947": {
+    "effect": "Slightly reduces lightning and dark damage."
+  },
+  "1948": {
+    "effect": "Slightly reduces ice and wind damage."
+  },
+  "1949": {
+    "effect": "Greatly reduces fire damage."
+  },
+  "1950": {
+    "effect": "Greatly reduces ice damage."
+  },
+  "1951": {
+    "effect": "Greatly reduces wind damage."
+  },
+  "1952": {
+    "effect": "Greatly reduces lightning damage."
+  },
+  "1953": {
+    "effect": "Greatly reduces dark damage."
+  },
+  "1954": {
+    "effect": "Greatly reduces light damage."
+  },
+  "1955": {
+    "effect": "Reduces fire damage."
+  },
+  "1956": {
+    "effect": "Reduces ice damage."
+  },
+  "1957": {
+    "effect": "Reduces wind damage."
+  },
+  "1958": {
+    "effect": "Reduces lightning damage."
+  },
+  "1959": {
+    "effect": "Reduces dark damage."
+  },
+  "1960": {
+    "effect": "Reduces light damage."
+  },
+  "1961": {
+    "effect": "Prevents poison."
+  },
+  "1962": {
+    "effect": "Prevents sleep."
+  },
+  "1963": {
+    "effect": "Prevents silence."
+  },
+  "1964": {
+    "effect": "Prevents blindness."
+  },
+  "1965": {
+    "effect": "Prevents terror."
+  },
+  "1966": {
+    "effect": "Prevents confusion."
+  },
+  "1967": {
+    "effect": "Prevents unconsciousness."
+  },
+  "1968": {
+    "effect": "Prevents instant death."
+  }
+}

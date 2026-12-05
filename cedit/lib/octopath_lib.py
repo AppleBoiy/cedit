@@ -24,11 +24,10 @@ diffs it against a fresh reparse of the pristine bytes" editing model
 instead of upstream's key-path edits-dict model. See games/octopath.py's
 own module docstring for exactly what is and isn't editable, and why.
 
-What's intentionally left out: second-job assignment, and adding a
-brand-new Capture slot (the save always has a fixed number of them) -
-upstream itself notes the former needs more validation than a plain id
-swap, and the latter has no equivalent to inventory's "empty slot" concept
-to allocate into.
+Second-job assignment is writable (an id from the profile's job names, or
+none); a brand-new Capture slot is not (the save always has a fixed number
+of them, with no equivalent to inventory's "empty slot" to allocate into) -
+an existing slot is emptied or refilled instead.
 
 The two JSON catalogs this module reads (item names/categories, and OT1's
 tame-monster names) ship here as real data copied from the upstream
@@ -134,6 +133,7 @@ DATA_DIR = Path(__file__).resolve().parent.parent / "data" / "octopath"
 ITEM_CATALOG_PATH = DATA_DIR / "items.json"
 OT2_ITEM_CATALOG_PATH = DATA_DIR / "items-ot2.json"
 CAPTURE_MONSTER_CATALOG_PATH = DATA_DIR / "monsters-ot1.json"
+ITEM_DETAILS_PATH = DATA_DIR / "item-details.json"
 CAPTURE_EMPTY_ID = EMPTY_U32
 
 
@@ -192,6 +192,16 @@ def load_item_catalog(path: Path = ITEM_CATALOG_PATH):
     except (OSError, json.JSONDecodeError) as exc:
         raise SaveError("The item catalog is missing or invalid") from exc
     return {int(row["id"]): row for row in rows}
+
+
+@cache
+def load_item_details(path: Path = ITEM_DETAILS_PATH):
+    """Equipment stats and effects by item id (OT1), from upstream's item-details.json; {} if absent."""
+    try:
+        rows = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    return {int(k): v for k, v in rows.items()}
 
 
 @cache

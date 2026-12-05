@@ -17,6 +17,7 @@ import unittest
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, ROOT)
 from cedit.games import octopath as octo_game
+from cedit.games import octopath_suite as suite
 
 
 def prop(name: str, value: int) -> bytes:
@@ -263,6 +264,97 @@ class TestDumpsRoundTrip(unittest.TestCase):
             if i == 3:
                 continue
             self.assertEqual(row["level"], i + 1)
+
+
+class TestSecondJob(unittest.TestCase):
+    def setUp(self):
+        self.data = octo_game.loads(fake_ot1_save())
+
+    def test_second_job_is_writable(self):
+        self.assertFalse(octo_game.read_only_check(self.data["characters"][0], "second_job_id", None))
+        self.assertTrue(octo_game.read_only_check(self.data["characters"][0], "first_job_id", 1))
+
+    def test_assign_and_clear_round_trip(self):
+        suite.set_second_job(self.data, 1, 4)
+        again = octo_game.loads(octo_game.dumps(self.data))
+        self.assertEqual(again["characters"][0]["second_job_id"], 4)
+        self.assertEqual(again["characters"][0]["second_job_name"], "Cleric")
+        suite.set_second_job(again, 1, None)
+        cleared = octo_game.loads(octo_game.dumps(again))
+        self.assertIsNone(cleared["characters"][0]["second_job_id"])
+
+    def test_unknown_job_refused(self):
+        with self.assertRaises(ValueError):
+            suite.set_second_job(self.data, 1, 99)
+        self.data["characters"][0]["second_job_id"] = 99
+        with self.assertRaises(ValueError):
+            octo_game.dumps(self.data)
+
+
+class TestSuite(unittest.TestCase):
+    def setUp(self):
+        self.data = octo_game.loads(fake_ot1_save())
+
+    def reload(self):
+        return octo_game.loads(octo_game.dumps(self.data))
+
+    def test_overview_and_character(self):
+        o = suite.read_overview(self.data)
+        self.assertEqual((o["game"], o["hero"], o["capture"], o["jobsEditable"]), ("ot1", 3, True, True))
+        c = suite.read_character(self.data, 2)
+        self.assertEqual(c["name"], "Tressa")
+        self.assertTrue(any(s["key"] == "Sword" and s["id"] == 1001 for s in c["equipment"]))
+
+    def test_item_details_resolve(self):
+        sword = next(s for s in suite.read_character(self.data, 1)["equipment"] if s["key"] == "Sword")
+        self.assertIn("Physical Attack 400", sword["detail"]["stats"])
+
+    def test_scalar_setters_check_bounds(self):
+        suite.set_money(self.data, "1,000")
+        suite.set_character_field(self.data, 4, "level", 50)
+        self.assertEqual(self.reload()["money"], 1000)
+        with self.assertRaises(ValueError):
+            suite.set_character_field(self.data, 4, "level", 100)
+        with self.assertRaises(ValueError):
+            suite.set_money(self.data, "lots")
+
+    def test_equipment_choices_fit_the_slot(self):
+        choices = suite.equipment_choices(self.data, "Shield")
+        self.assertTrue(choices and all(c["id"] != 1001 for c in choices))
+        suite.set_equipment(self.data, 1, "Sword", 1002)
+        with self.assertRaises(ValueError):
+            suite.set_equipment(self.data, 1, "Sword", 1601)
+        suite.set_equipment(self.data, 1, "Sword", None)
+        sword = next(s for s in self.reload()["characters"][0]["equipment"] if s["slot_key"] == "Sword")
+        self.assertIsNone(sword["id"])
+
+    def test_inventory_add_change_remove(self):
+        suite.set_inventory_count(self.data, 1, 7)
+        suite.set_inventory_count(self.data, 2, 5)          # new, into the empty slot
+        with self.assertRaises(ValueError):
+            suite.set_inventory_count(self.data, 3, 1)      # no second free slot
+        counts = {r["id"]: r["count"] for r in self.reload()["inventory"]}
+        self.assertEqual(counts, {1: 7, 2: 5})
+        suite.set_inventory_count(self.data, 1, 0)
+        self.assertEqual([r["id"] for r in suite.read_inventory(self.data)], [2])
+        self.assertEqual({r["id"] for r in self.reload()["inventory"]}, {2})
+        self.assertNotIn(2, [r["id"] for r in suite.inventory_catalog(self.data)])
+
+    def test_capture_edits(self):
+        suite.set_capture(self.data, 1, "id", 2)
+        suite.set_capture(self.data, 1, "count", 4)
+        suite.set_capture(self.data, 0, "id", None)
+        slots = self.reload()["capture"]["slots"]
+        self.assertEqual((slots[1]["id"], slots[1]["count"], slots[0]["id"]), (2, 4, None))
+        with self.assertRaises(ValueError):
+            suite.set_capture(self.data, 1, "id", 99999)
+
+    def test_presets(self):
+        suite.apply_preset(self.data, "money")
+        suite.apply_preset(self.data, "levels")
+        again = self.reload()
+        self.assertEqual(again["money"], 9_999_999)
+        self.assertTrue(all(c["level"] == 99 for c in again["characters"]))
 
 
 if __name__ == "__main__":

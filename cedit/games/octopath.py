@@ -32,11 +32,14 @@ here:
     fresh pristine reparse" editing model instead of upstream's
     key-path edits dict.
 
-    Left out deliberately: second job assignment (upstream itself notes
-    this needs more validation than a plain id swap), and adding a
-    brand-new Capture slot (the save always has a fixed number of slots;
-    only editing an existing one's contents is supported, same as
-    inventory only ever reuses slots the save already allocated).
+    Also writable: a traveler's second job (OT1: one of the twelve jobs, or
+    none; the first job is each traveler's fixed native class and stays
+    read-only).
+
+    Left out deliberately: adding a brand-new Capture slot (the save always
+    has a fixed number of slots; only editing an existing one's contents is
+    supported, same as inventory only ever reuses slots the save already
+    allocated).
 
   read_only_check() below is what enforces that split: it blocks every
   field outside the writable set from being edited in the tree at all,
@@ -83,8 +86,9 @@ def loads(raw_bytes):
 
 # Character fields safe to write back: exactly the stat/bonus fields
 # lib/octopath_lib.parse_save records a fixed offset for. Job IDs have
-# offsets too, but are excluded here (see module docstring).
+# offsets too; only the second job is writable (see module docstring).
 _EDITABLE_CHARACTER_FIELDS = frozenset(octo_lib.CHARACTER_PROPERTIES.keys())
+_EDITABLE_CHARACTER_KEYS = _EDITABLE_CHARACTER_FIELDS | {"second_job_id"}
 _EDITABLE_ROOT_FIELDS = frozenset({"money", "hero"})
 _EDITABLE_CAPTURE_FIELDS = frozenset({"id", "count", "used"})
 
@@ -132,7 +136,7 @@ def read_only_check(container, key, value):
     if _looks_like_root(container):
         return key not in _EDITABLE_ROOT_FIELDS
     if _looks_like_character_row(container):
-        return key not in _EDITABLE_CHARACTER_FIELDS
+        return key not in _EDITABLE_CHARACTER_KEYS
     if _looks_like_equipment_slot(container):
         return key != "id"
     if _looks_like_inventory_item(container):
@@ -155,6 +159,18 @@ def _check_bounds(field, value):
     lo, hi = limits
     if not lo <= value <= hi:
         raise ValueError(f"{field} must be between {lo:,} and {hi:,} (got {value:,})")
+
+
+def check_second_job(profile, value):
+    """None (no second job) or a job id this game knows; anything else is refused."""
+    if value is None or value == octo_lib.NO_SECOND_JOB:
+        return octo_lib.NO_SECOND_JOB
+    value = int(value)
+    if not profile.job_names:
+        raise ValueError(f"Second job isn't editable in {profile.name}")
+    if value not in profile.job_names:
+        raise ValueError(f"Unknown job id {value}")
+    return value
 
 
 def dumps(data):
@@ -188,9 +204,15 @@ def dumps(data):
         if before_row is None:
             continue  # traveler id changed out from under us - nothing safe to write for it
 
+        if "second_job_id" in before_row["_offsets"] and "second_job_id" in row:
+            new_job = check_second_job(game_profile, row["second_job_id"])
+            old_job = octo_lib.NO_SECOND_JOB if before_row["second_job_id"] is None else before_row["second_job_id"]
+            if new_job != old_job:
+                struct.pack_into("<I", raw, before_row["_offsets"]["second_job_id"], new_job)
+
         for field, offset in before_row["_offsets"].items():
-            if field == "second_job_id" or field not in _EDITABLE_CHARACTER_FIELDS:
-                continue  # not writable in cedit - never repacked
+            if field not in _EDITABLE_CHARACTER_FIELDS:
+                continue  # not a plain stat - handled above or never repacked
             value = row.get(field)
             if value is None:
                 continue
@@ -302,8 +324,14 @@ def dumps(data):
     verify_by_id = {row["id"]: row for row in verify["characters"]}
     for row in data["characters"]:
         vrow = verify_by_id.get(row["id"])
-        for field in before_chars.get(row["id"], {}).get("_offsets", {}):
-            if field == "second_job_id" or field not in _EDITABLE_CHARACTER_FIELDS:
+        before_offsets = before_chars.get(row["id"], {}).get("_offsets", {})
+        if "second_job_id" in before_offsets and "second_job_id" in row:
+            expected_job = check_second_job(game_profile, row["second_job_id"])
+            actual_job = vrow["second_job_id"] if vrow else None
+            if (octo_lib.NO_SECOND_JOB if actual_job is None else actual_job) != expected_job:
+                raise ValueError(f"Post-write verification failed for {row['name']} - second job")
+        for field in before_offsets:
+            if field not in _EDITABLE_CHARACTER_FIELDS:
                 continue
             expected = row.get(field)
             if expected is None:
@@ -369,14 +397,12 @@ PROFILE = GameProfile(
     notes=(
         "Auto-detects Octopath Traveler vs. Octopath Traveler II from the save "
         "itself. Editable: money, starting traveler, each character's "
-        "level/EXP/HP/MP/job points/stat bonuses, which item occupies an "
+        "level/EXP/HP/MP/job points/stat bonuses, second job (OT1), which item occupies an "
         "equipment slot, an inventory item's count (only for items the catalog "
         "marks non-progression-linked - also works to add a new item into any "
         "still-empty inventory slot), and (OT1) each Capture slot's monster/"
-        "count/caught flag. Second-job assignment and adding brand-new Capture "
-        "slots are not supported.\n"
-        "Item/monster names show as 'Unknown item/monster <id>' until the real "
-        "catalogs from the upstream project's static/ folder are dropped into "
-        "data/octopath/ (see the README.md there)."
+        "count/caught flag. Adding brand-new Capture slots is not supported. "
+        "Octopath Traveler II's item catalog is empty upstream too, so its "
+        "inventory shows 'Unknown item <id>' and stays read-only."
     ),
 )

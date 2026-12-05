@@ -272,13 +272,14 @@ Octopath Traveler / II
   against the item catalog's category), an inventory item's count (only
   for items the catalog marks non-progression-linked - also works to add a
   brand-new item into any still-empty inventory slot), and (OT1) each
-  Capture slot's monster/count/caught flag. Not supported: second-job
-  assignment, and adding entirely new Capture slots (the save always has a
-  fixed number of them). Item/monster names need the catalogs in
-  cedit/data/octopath/ - see cedit/data/octopath/README.md if they ever go missing or
-  get swapped for the wrong file (items.json and item-details.json in your
-  own octopath-save-editor repo have similar names but different schemas -
-  easy to mix up).
+  Capture slot's monster/count/caught flag, and (OT1) each traveler's second
+  job. Not supported: adding entirely new Capture slots (the save always has
+  a fixed number of them). cedit/games/octopath_suite.py holds the editor
+  rules shared by front ends (the hub plugin's Octopath editor): overview,
+  travelers, gear with stats, inventory, captures and the Max presets.
+  Item/monster names and equipment stats need the catalogs in
+  cedit/data/octopath/ - see cedit/data/octopath/README.md (items.json and
+  item-details.json have similar names but different schemas).
 
 Dave the Diver (Steam / macOS)
   *_GD.sav files are JSON obfuscated with a repeating XOR cipher keyed on
