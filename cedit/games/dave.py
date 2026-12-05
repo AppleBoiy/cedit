@@ -63,6 +63,9 @@ DEFAULT_SAVE_DIRS = [
     str(_APP_SUPPORT / "nexon" / "DAVE THE DIVER" / "SData"),
     str(_APP_SUPPORT / "com.nexon.dave" / "SteamSData"),
 ]
+# The Steam build keeps its saves in Steam's own folder, one per Steam account:
+# Steam/userdata/<steam id>/1868140/remote/GameSave_00_GD.sav (1868140 = the game's app id).
+DEFAULT_SAVE_DIRS += sorted(str(p) for p in (_APP_SUPPORT / "Steam" / "userdata").glob("*/1868140/remote"))
 
 # These are C# `int` (Int32) in the game's PlayerInfo/DLC save structs -
 # not enforced as a hard clamp here (cedit's generic quick-edit doesn't do
